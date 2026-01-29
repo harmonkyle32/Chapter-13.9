@@ -1,0 +1,40 @@
++--------------------------------------------------+
+|              GeometricObject                     |
++--------------------------------------------------+
+| - color : String                                  |
+| - filled : boolean                                |
+| - dateCreated : java.util.Date                    |
++--------------------------------------------------+
+| + getColor() : String                             |
+| + setColor(String) : void                         |
+| + isFilled() : boolean                            |
+| + setFilled(boolean) : void                       |
+| + getDateCreated() : Date                         |
+| + toString() : String                             |
++--------------------------------------------------+
+
+            ▲
+            │ (extends)
+
++--------------------------------------------------+
+|                  Circle                          |
++--------------------------------------------------+
+| - radius : double                                 |
++--------------------------------------------------+
+| + getRadius() : double                            |
+| + setRadius(double) : void                        |
+| + getArea() : double                              |
+| + getDiameter() : double                          |
+| + getPerimeter() : double                         |
+| + equals(Object) : boolean                        |
+| + compareTo(Circle) : int                         |
+| + printCircle() : void                            |
++--------------------------------------------------+
+            ▲
+            │ (implements)
+
++--------------------------------------------------+
+|              Comparable<Circle>                  |
++--------------------------------------------------+
+| + compareTo(Circle) : int                         |
++--------------------------------------------------+
